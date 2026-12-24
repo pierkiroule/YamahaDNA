@@ -1,0 +1,2 @@
+# Yamaha DNA •°
+Android MIDI discovery prototype. Connect a Yamaha via USB, select the device, scan known CSP properties. Read-only until an explicit reversible write test succeeds. No audio return, no note echo. CSP wire format and property identifiers: https://github.com/hugbug/conpianist/wiki/CSP-message-format and https://github.com/hugbug/conpianist/blob/develop/Source/Piano/PianoMessage.cpp (protocol facts, independent Java implementation). CLP-825 compatibility is experimental. Debug APK in GitHub Actions.
